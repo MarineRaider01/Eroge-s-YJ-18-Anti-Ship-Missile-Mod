@@ -1,2 +1,11 @@
-# Eroge-s-YJ-18-Anti-Ship-Missile-Mod
-The YJ-18 Anti-Ship Missile MOD adds the YJ-18 to Nuclear Option, featuring a realistic three-stage flight profile: sea-skimming cruise followed by a Mach 3 terminal sprint
+# Eroge-s-Missile-Pack
+
+ErogeWeaponPack —— Nuclear Option Six-in-One Missile Weapon Pack
+
+3A Production: AI Code, AI Art, AI Text
+
+Version 0.1.3
+
+This pack contains 6 missiles: AGM-84H SLAM-ER / YJ-18E / YJ-20 ASBM / PL-15E / PL-17 / Shahed-136.
+
+All assets are built into a single DLL file; no additional files required.
